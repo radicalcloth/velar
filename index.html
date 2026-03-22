@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELAR — Restoration. Protection. Perfection. | Auckland, NZ</title>
+  <meta name="description" content="VELAR is Auckland's premier restoration and protection studio. Specialising in luxury vehicle detailing, PPF, ceramic coatings, marine detailing, residential surface protection, and Koch Chemie product supply." />
+  <meta name="keywords" content="car detailing Auckland, PPF Auckland, ceramic coating Auckland, luxury car restoration NZ, paint protection film, Koch Chemie NZ, Ferrari detailing, Porsche detailing" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Suisse+Intl:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link href = "css/styles.css" rel = "stylesheet">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo" onclick="showPage('home')">VELAR<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('services')">Services</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+    <li><a href="#" onclick="showPage('products')">Products</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="showPage('contact')">Book a Consultation</a>
+  <button class="nav-burger" id="burger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#" onclick="showPage('home'); closeMobileMenu()">Home</a>
+  <a href="#" onclick="showPage('services'); closeMobileMenu()">Services</a>
+  <a href="#" onclick="showPage('about'); closeMobileMenu()">About</a>
+  <a href="#" onclick="showPage('gallery'); closeMobileMenu()">Gallery</a>
+  <a href="#" onclick="showPage('products'); closeMobileMenu()">Products</a>
+  <a href="#" onclick="showPage('contact'); closeMobileMenu()">Contact</a>
+</div>
+
+<!-- ======================== HOME PAGE ======================== -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-visual">
+      <!-- Decorative SVG lines representing car profile / speed lines -->
+      <svg style="position:absolute;right:0;top:0;width:55%;height:100%;opacity:0.07" viewBox="0 0 600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="350" x2="600" y2="200" stroke="#b8986a" stroke-width="0.5"/>
+        <line x1="0" y1="380" x2="600" y2="230" stroke="#b8986a" stroke-width="0.5"/>
+        <line x1="0" y1="410" x2="600" y2="260" stroke="#b8986a" stroke-width="0.5"/>
+        <line x1="100" y1="0" x2="600" y2="450" stroke="#b8986a" stroke-width="0.3"/>
+        <line x1="200" y1="0" x2="600" y2="350" stroke="#b8986a" stroke-width="0.3"/>
+        <circle cx="480" cy="420" r="180" stroke="#b8986a" stroke-width="0.4" fill="none"/>
+        <circle cx="480" cy="420" r="120" stroke="#b8986a" stroke-width="0.3" fill="none"/>
+        <circle cx="480" cy="420" r="60" stroke="#b8986a" stroke-width="0.3" fill="none"/>
+        <!-- Car silhouette suggestion -->
+        <path d="M120 500 Q200 420 320 410 Q420 405 500 420 Q550 430 560 500 L120 500Z" stroke="#b8986a" stroke-width="0.6" fill="none"/>
+        <path d="M200 410 Q240 360 300 355 Q360 350 400 360 Q440 370 460 410" stroke="#b8986a" stroke-width="0.4" fill="none"/>
+      </svg>
+    </div>
+    <div class="hero-bg"></div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="label">Auckland, New Zealand</span>
+      </div>
+      <h1 class="display-xl hero-title">
+        Every surface.<br>
+        <span class="italic">Perfected.</span>
+      </h1>
+      <p class="body-lg hero-subtitle">
+        Auckland's definitive restoration and protection studio. We work on what matters most — your vehicles, your vessels, your property.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" onclick="showPage('services')">
+          Explore Services
+          <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a href="#" class="btn-outline" onclick="showPage('gallery')">
+          View Our Work
+          <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">10<span style="color:var(--accent-gold)">+</span></div>
+        <div class="stat-label">Years of Mastery</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">800<span style="color:var(--accent-gold)">+</span></div>
+        <div class="stat-label">Projects Completed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">6</div>
+        <div class="stat-label">Service Specialisms</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section-intro">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-left fade-in-up">
+          <span class="label" style="display:block;margin-bottom:1.5rem">What We Do</span>
+          <h2 class="display-md">We restore what<br>others overlook.</h2>
+        </div>
+        <div class="intro-right fade-in-up">
+          <p class="body-lg">VELAR is Auckland's most trusted partner for high-end restoration, protection, and precision finishing. We service luxury and performance vehicles, marine craft, and residential surfaces — always to the same uncompromising standard.</p>
+          <p>From a full mechanical restoration and respray of a classic Ferrari to a ceramic coating on a Remuera home, our work is defined by the same core values: precision, patience, and permanence.</p>
+          <div style="margin-top:2.5rem">
+            <a href="#" class="btn-outline" onclick="showPage('about')">
+              Our Story
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="section-services-preview">
+    <div class="container">
+      <div class="services-header">
+        <div>
+          <span class="label" style="display:block;margin-bottom:1rem">Our Services</span>
+          <h2 class="display-md fade-in-up">Precision across<br>every discipline.</h2>
+        </div>
+        <a href="#" class="btn-outline" onclick="showPage('services')">
+          All Services
+          <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">01</div>
+          <h3>Paint Protection Film</h3>
+          <p>Military-grade PPF applied with surgical precision. Invisible, self-healing, and built to last — protecting your vehicle's finish from stone chips, road debris, and UV degradation.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">02</div>
+          <h3>Ceramic Coating</h3>
+          <p>Professional-grade Ceramic Pro coatings for vehicles, boats, and residential surfaces. A permanent bond to your paintwork, creating hydrophobic protection that endures for years.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">03</div>
+          <h3>Full Restoration</h3>
+          <p>Complete vehicle restorations — from panel work and underbody treatment to mechanical rebuilds. We return vehicles to better than their original condition.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">04</div>
+          <h3>Paint & Wrap</h3>
+          <p>Our in-house paint shop handles everything from colour correction to full resprays, including premium vehicle wrapping for those seeking transformation without permanence.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">05</div>
+          <h3>Marine Detailing</h3>
+          <p>Specialist marine surface care for all vessel types. Salt, UV, and biofouling protection — keeping your craft in show-ready condition in New Zealand's demanding coastal environment.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+        <div class="service-card fade-in-up">
+          <div class="service-card-num">06</div>
+          <h3>Residential Protection</h3>
+          <p>Ceramic coatings for architectural surfaces — glass, stone, timber, and cladding. Long-term protection that keeps your home looking pristine with minimal maintenance.</p>
+          <a href="#" class="service-card-link" onclick="showPage('services')">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="feature-band">
+    <div class="marquee-track">
+      <span class="marquee-item"><strong>Ferrari</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Porsche</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>BMW M</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Mercedes-AMG</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Lamborghini</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Bentley</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>McLaren</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Aston Martin</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Range Rover</strong><span class="marquee-dot"></span></span>
+      <!-- Duplicate for loop -->
+      <span class="marquee-item"><strong>Ferrari</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Porsche</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>BMW M</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Mercedes-AMG</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Lamborghini</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Bentley</span><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>McLaren</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Aston Martin</strong><span class="marquee-dot"></span></span>
+      <span class="marquee-item"><strong>Range Rover</strong><span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- Philosophy -->
+  <section class="section-philosophy">
+    <div class="container">
+      <div class="philosophy-grid">
+        <div class="philosophy-visual fade-in-up">
+          <div class="philosophy-visual-inner"></div>
+          <!-- Abstract geometric representing precision/craft -->
+          <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.15" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="40" width="320" height="420" stroke="#b8986a" stroke-width="0.5"/>
+            <rect x="70" y="70" width="260" height="360" stroke="#b8986a" stroke-width="0.3"/>
+            <line x1="40" y1="250" x2="360" y2="250" stroke="#b8986a" stroke-width="0.3"/>
+            <line x1="200" y1="40" x2="200" y2="460" stroke="#b8986a" stroke-width="0.3"/>
+            <circle cx="200" cy="250" r="80" stroke="#b8986a" stroke-width="0.5"/>
+            <circle cx="200" cy="250" r="40" stroke="#b8986a" stroke-width="0.3"/>
+            <path d="M200 170 L200 330 M120 250 L280 250" stroke="#b8986a" stroke-width="0.4"/>
+          </svg>
+          <div class="philosophy-visual-label">
+            <span class="label">Est. Auckland, NZ</span>
+          </div>
+        </div>
+
+        <div class="philosophy-text fade-in-up">
+          <span class="label">Our Philosophy</span>
+          <h2 class="display-md">Built on the<br>pursuit of perfect.</h2>
+
+          <div class="philosophy-pillars">
+            <div class="pillar">
+              <span class="pillar-num">I.</span>
+              <div class="pillar-text">
+                <h4>Uncompromising Craft</h4>
+                <p>Every project receives the same meticulous attention, whether it's a daily driver or a concours-prepared classic.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">II.</span>
+              <div class="pillar-text">
+                <h4>Long-Term Thinking</h4>
+                <p>We work for the longevity of your investment. Protection that lasts years, not weeks.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">III.</span>
+              <div class="pillar-text">
+                <h4>Total Transparency</h4>
+                <p>Honest consultations, detailed documentation, and no surprises. You'll always know exactly what we're doing and why.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">IV.</span>
+              <div class="pillar-text">
+                <h4>Product Integrity</h4>
+                <p>We only use and supply products we trust implicitly — including our exclusive Koch Chemie range.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vehicle Brands -->
+  <section class="section-brands">
+    <div class="container">
+      <div class="brands-header fade-in-up">
+        <span class="label">Vehicles We Specialise In</span>
+        <h2 class="display-sm" style="margin-top:1rem">Trusted by owners of the world's<br>finest automobiles.</h2>
+      </div>
+      <div class="brands-grid">
+        <div class="brand-item">Ferrari</div>
+        <div class="brand-item">Porsche</div>
+        <div class="brand-item">Lamborghini</div>
+        <div class="brand-item">McLaren</div>
+        <div class="brand-item">Bentley</div>
+        <div class="brand-item">Aston Martin</div>
+        <div class="brand-item">BMW M</div>
+        <div class="brand-item">Mercedes-AMG</div>
+        <div class="brand-item">Rolls-Royce</div>
+        <div class="brand-item">Range Rover</div>
+        <div class="brand-item">Audi RS</div>
+        <div class="brand-item">Maserati</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="section-testimonial">
+    <div class="container">
+      <div class="testimonial-inner fade-in-up">
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">VELAR treated my 911 GT3 with the same reverence I do. The PPF and ceramic finish is flawless — I can't recommend them highly enough to anyone who truly cares about their vehicle.</p>
+        <span class="testimonial-author">— James W., Porsche 911 GT3 RS Owner, Auckland</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Koch Chemie -->
+  <section class="section-koch">
+    <div class="container">
+      <div class="koch-grid">
+        <div class="koch-text fade-in-up">
+          <span class="label">Official NZ Distributor</span>
+          <h2 class="display-md">Koch Chemie.<br>The chemistry of <span style="font-style:italic;color:var(--accent-gold)">exceptional.</span></h2>
+          <p>We are proud to be New Zealand's official importer and supplier of Koch Chemie — Germany's most trusted professional-grade detailing chemistry. Available exclusively through VELAR for trade and retail.</p>
+          <p>From pH-neutral shampoos to advanced coating boosters, the full range is available through our studio and online.</p>
+          <div style="margin-top:2.5rem;display:flex;gap:1rem">
+            <a href="#" class="btn-primary" onclick="showPage('products')">
+              Shop Products
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="koch-products fade-in-up">
+          <div class="koch-product-item">
+            <h4>Nano Magic Shampoo</h4>
+            <p>Premium pH-neutral wash with SiO2 protection</p>
+          </div>
+          <div class="koch-product-item">
+            <h4>F6.01 Alloy Cleaner</h4>
+            <p>Acid-free wheel & brake dust remover</p>
+          </div>
+          <div class="koch-product-item">
+            <h4>H9.01 Heavy Cut</h4>
+            <p>Professional compound for deep scratch removal</p>
+          </div>
+          <div class="koch-product-item">
+            <h4>Drying Towels Pro</h4>
+            <p>Ultrafine microfibre for zero-scratch drying</p>
+          </div>
+          <div class="koch-product-item">
+            <h4>Coating Booster</h4>
+            <p>SiO2 spray sealant & coating refresher</p>
+          </div>
+          <div class="koch-product-item">
+            <h4>Interior Detailer</h4>
+            <p>Conditioning and protection for all surfaces</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta-inner fade-in-up">
+        <span class="label">Begin Your Project</span>
+        <h2 class="display-lg">Ready to protect<br>what you value most?</h2>
+        <p>Every project begins with a consultation. Tell us about your vehicle, vessel, or property and we'll outline the perfect approach.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary" onclick="showPage('contact')">
+            Book a Consultation
+            <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+          <a href="#" class="btn-outline" onclick="showPage('gallery')">View Our Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>VELAR<span>.</span></h3>
+          <p>Auckland's premier restoration, protection, and surface perfection studio. Servicing luxury vehicles, marine craft, and residential properties across New Zealand.</p>
+          <div style="margin-top:2rem;display:flex;gap:1rem">
+            <a href="#" style="font-size:0.75rem;color:var(--mid-grey);text-decoration:none;transition:color 0.2s" onmouseover="this.style.color='var(--accent-gold)'" onmouseout="this.style.color='var(--mid-grey)'">Instagram</a>
+            <a href="#" style="font-size:0.75rem;color:var(--mid-grey);text-decoration:none;transition:color 0.2s" onmouseover="this.style.color='var(--accent-gold)'" onmouseout="this.style.color='var(--mid-grey)'">Facebook</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('services')">Paint Protection Film</a></li>
+            <li><a href="#" onclick="showPage('services')">Ceramic Coating</a></li>
+            <li><a href="#" onclick="showPage('services')">Vehicle Wrapping</a></li>
+            <li><a href="#" onclick="showPage('services')">Full Restoration</a></li>
+            <li><a href="#" onclick="showPage('services')">Marine Detailing</a></li>
+            <li><a href="#" onclick="showPage('services')">Residential Coating</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('about')">About VELAR</a></li>
+            <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+            <li><a href="#" onclick="showPage('products')">Koch Chemie Products</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+6493001234">+64 9 300 1234</a></li>
+            <li><a href="mailto:studio@velar.co.nz">studio@velar.co.nz</a></li>
+            <li><a href="#">Auckland, New Zealand</a></li>
+            <li style="color:var(--mid-grey);font-size:0.82rem;margin-top:0.5rem">Mon–Fri 8am–6pm<br>Sat 9am–3pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 VELAR Studio Ltd. All rights reserved.</span>
+        <span>Auckland, New Zealand</span>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-home -->
+
+
+<!-- ======================== SERVICES PAGE ======================== -->
+<div class="page" id="page-services">
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="label page-hero-label">Our Expertise</span>
+      <h1 class="display-lg">Services built for<br>discerning <span style="font-style:italic;color:var(--accent-gold)">standards.</span></h1>
+      <p class="body-lg" style="max-width:560px;margin-top:1.5rem;color:var(--pale-grey)">From single-stage paint corrections to full ground-up restorations, every service is delivered with the same commitment to excellence. We don't do average work.</p>
+    </div>
+  </section>
+
+  <section style="padding-bottom:var(--spacing-xl)">
+    <div class="container">
+      <div class="services-detail-grid">
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">01</span>
+          <span class="label">Surface Protection</span>
+          <h3>Paint Protection Film (PPF)</h3>
+          <p>VELAR applies XPEL and Stek PPF to exact tolerances using computer-cut templates, ensuring perfect coverage with virtually invisible seams. Our team has completed hundreds of full-car PPF installations on some of New Zealand's most valuable vehicles.</p>
+          <ul class="service-features">
+            <li>Full front-end and full-vehicle options</li>
+            <li>Self-healing TPU film technology</li>
+            <li>10-year manufacturer warranty available</li>
+            <li>Gloss, matte, and satin finishes</li>
+            <li>PPF + ceramic coating packages</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">02</span>
+          <span class="label">Nanotechnology</span>
+          <h3>Ceramic Coating</h3>
+          <p>As a Ceramic Pro certified installer, we apply multi-layer coatings that chemically bond to paint, providing permanent hydrophobic protection. We offer coatings for vehicles, boats, aircraft interiors, and residential glass and stone.</p>
+          <ul class="service-features">
+            <li>Ceramic Pro Sport, Silver, Gold & Platinum packages</li>
+            <li>Ceramic Pro Marine range</li>
+            <li>Residential glass & surface coatings</li>
+            <li>Certified installer warranty</li>
+            <li>Annual maintenance programmes</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">03</span>
+          <span class="label">Paint Refinishing</span>
+          <h3>Paint Shop & Respray</h3>
+          <p>Our climate-controlled spray booth and trained finishing technicians deliver factory-quality refinishing and custom colour work. From partial panel resprays to full restorations, colour accuracy and application quality are paramount.</p>
+          <ul class="service-features">
+            <li>Full and partial vehicle resprays</li>
+            <li>Paint correction — 1, 2, and 3-stage</li>
+            <li>Single-stage and multi-stage clear coats</li>
+            <li>Custom colour mixing and matching</li>
+            <li>OEM finish restoration</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">04</span>
+          <span class="label">Transformation</span>
+          <h3>Vehicle Wrapping</h3>
+          <p>Change your vehicle's appearance without permanence using premium cast vinyl. Our installers are trained in Avery Dennison and 3M wrapping techniques, handling everything from simple colour changes to complex graphic applications.</p>
+          <ul class="service-features">
+            <li>Full and partial vehicle wraps</li>
+            <li>Colour change wraps</li>
+            <li>Commercial fleet graphics</li>
+            <li>Chrome delete and trim accents</li>
+            <li>Satin, gloss, matte, and textured finishes</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">05</span>
+          <span class="label">Complete Restoration</span>
+          <h3>Full Vehicle Restoration</h3>
+          <p>Our most comprehensive service takes a vehicle from its current state to concours-grade condition. Underbody restoration, mechanical rebuilds, full paint refinishing, and interior detailing — managed end to end by our team.</p>
+          <ul class="service-features">
+            <li>Underbody cleaning, rust treatment & coating</li>
+            <li>Mechanical servicing & engine bay detail</li>
+            <li>Full interior restoration</li>
+            <li>Concours preparation</li>
+            <li>Photography and documentation</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">06</span>
+          <span class="label">Detailing</span>
+          <h3>Luxury & Prestige Detailing</h3>
+          <p>A thorough, hand detailing service for owners who expect the finest. Using exclusively Koch Chemie products, our detailers treat each vehicle with the care and precision it deserves, from safe wash processes to interior conditioning.</p>
+          <ul class="service-features">
+            <li>Full detail & decontamination</li>
+            <li>Engine bay cleaning & dressing</li>
+            <li>Leather & interior conditioning</li>
+            <li>Odour elimination</li>
+            <li>Headlight restoration</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">07</span>
+          <span class="label">Marine</span>
+          <h3>Marine Detailing & Protection</h3>
+          <p>New Zealand's coastal environment is among the most demanding in the world for surface protection. We specialise in marine detailing and Ceramic Pro Marine coatings, protecting your vessel's hull, superstructure, and glass.</p>
+          <ul class="service-features">
+            <li>Hull and topsides cleaning & polishing</li>
+            <li>Ceramic Pro Marine coatings</li>
+            <li>Teak deck restoration</li>
+            <li>Stainless steel polishing</li>
+            <li>Antifouling preparation</li>
+          </ul>
+        </div>
+
+        <div class="service-detail-card fade-in-up">
+          <span class="service-num">08</span>
+          <span class="label">Property</span>
+          <h3>Residential Surface Protection</h3>
+          <p>Extend your home's exterior life and reduce maintenance time with our ceramic coating services for glass, cladding, and stone. We work with premium residential and architectural clients throughout Greater Auckland.</p>
+          <ul class="service-features">
+            <li>Window & glass ceramic coatings</li>
+            <li>Exterior cladding protection</li>
+            <li>Stone and tile sealing</li>
+            <li>Shower glass treatments</li>
+            <li>Anti-graffiti coatings</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta-inner fade-in-up">
+        <span class="label">Get Started</span>
+        <h2 class="display-lg">Enquire about<br>your project.</h2>
+        <p>Contact us for a no-obligation consultation and we'll recommend the right combination of services for your specific requirements.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary" onclick="showPage('contact')">
+            Request a Quote
+            <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05)">
+        <span style="font-family:var(--font-display);font-size:1.2rem;letter-spacing:0.1em">VELAR<span style="color:var(--accent-gold)">.</span></span>
+        <span>© 2025 VELAR Studio Ltd.</span>
+        <a href="#" onclick="showPage('contact')" style="color:var(--accent-gold);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase">Book a Consultation →</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-services -->
+
+
+<!-- ======================== ABOUT PAGE ======================== -->
+<div class="page" id="page-about">
+
+  <section class="about-intro">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div class="fade-in-up">
+          <span class="label" style="display:block;margin-bottom:1.5rem">Our Story</span>
+          <h1 class="display-lg">Mastery takes<br><span style="font-style:italic;color:var(--accent-gold)">time.</span></h1>
+        </div>
+        <div class="fade-in-up">
+          <p class="body-lg" style="margin-bottom:1.5rem">VELAR was founded on a simple belief: New Zealand's high-net-worth clients deserved a studio that matched international standards of craft, product quality, and professionalism.</p>
+          <p style="margin-bottom:1.2rem">Over more than a decade, we have built a reputation on consistently exceeding expectations — on project after project, surface after surface. Our clients trust us with vehicles that can't afford second-rate work.</p>
+          <p style="margin-bottom:1.2rem">Today, VELAR is Auckland's definitive destination for luxury vehicle detailing, full restoration, protective coatings, and precision finishing across automotive, marine, and residential applications.</p>
+          <p>We are also New Zealand's official importer of Koch Chemie products — the professional-grade German chemistry we trust for every detail of our work.</p>
+        </div>
+      </div>
+
+      <div class="about-stats-row" style="margin-top:var(--spacing-lg)">
+        <div class="about-stat">
+          <div class="num">10<span class="unit">+</span></div>
+          <p>Years in operation</p>
+        </div>
+        <div class="about-stat">
+          <div class="num">800<span class="unit">+</span></div>
+          <p>Projects completed</p>
+        </div>
+        <div class="about-stat">
+          <div class="num">6</div>
+          <p>Service specialisms</p>
+        </div>
+        <div class="about-stat">
+          <div class="num">1<span class="unit">st</span></div>
+          <p>Koch Chemie NZ importer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="team-section">
+    <div class="container">
+      <div style="margin-bottom:var(--spacing-lg)">
+        <span class="label" style="display:block;margin-bottom:1.5rem">The Team</span>
+        <h2 class="display-md fade-in-up">The people behind<br>the perfection.</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card fade-in-up">
+          <div class="team-photo">
+            <div class="team-photo-overlay"></div>
+            <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.05" viewBox="0 0 300 400"><circle cx="150" cy="150" r="60" stroke="#b8986a" fill="none"/><line x1="0" y1="200" x2="300" y2="200" stroke="#b8986a" stroke-width="0.5"/></svg>
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" opacity="0.15"><circle cx="24" cy="18" r="10" stroke="#b8986a"/><path d="M4 44c0-11 9-16 20-16s20 5 20 16" stroke="#b8986a" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <h3>Marcus Tane</h3>
+          <span class="role">Founder & Lead Technician</span>
+          <p style="font-size:0.85rem;color:var(--light-grey);margin-top:0.75rem">20 years in prestige automotive finishing. Trained in Germany and the UK before establishing VELAR in Auckland.</p>
+        </div>
+        <div class="team-card fade-in-up">
+          <div class="team-photo">
+            <div class="team-photo-overlay"></div>
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" opacity="0.15"><circle cx="24" cy="18" r="10" stroke="#b8986a"/><path d="M4 44c0-11 9-16 20-16s20 5 20 16" stroke="#b8986a" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <h3>Olivia Chen</h3>
+          <span class="role">Ceramic Coating Specialist</span>
+          <p style="font-size:0.85rem;color:var(--light-grey);margin-top:0.75rem">Ceramic Pro Master Installer with expertise in luxury automotive and architectural coatings.</p>
+        </div>
+        <div class="team-card fade-in-up">
+          <div class="team-photo">
+            <div class="team-photo-overlay"></div>
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" opacity="0.15"><circle cx="24" cy="18" r="10" stroke="#b8986a"/><path d="M4 44c0-11 9-16 20-16s20 5 20 16" stroke="#b8986a" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <h3>Dean Parore</h3>
+          <span class="role">Paint & Restoration Lead</span>
+          <p style="font-size:0.85rem;color:var(--light-grey);margin-top:0.75rem">Specialist in concours-quality paint corrections, full resprays, and classic vehicle restoration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section style="padding:var(--spacing-xl) 0">
+    <div class="container">
+      <div style="text-align:center;max-width:700px;margin:0 auto var(--spacing-lg)">
+        <span class="label" style="display:block;margin-bottom:1.5rem">Why VELAR</span>
+        <h2 class="display-md fade-in-up">What sets us apart.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.05)">
+        <div style="background:var(--black);padding:2.5rem" class="fade-in-up">
+          <div style="width:32px;height:1px;background:var(--accent-gold);margin-bottom:1.5rem"></div>
+          <h3 style="font-size:1.1rem;color:var(--white);margin-bottom:0.75rem">Certified Expertise</h3>
+          <p style="font-size:0.85rem;color:var(--light-grey)">Ceramic Pro certified, XPEL trained, and backed by manufacturer warranties. We carry certifications that matter.</p>
+        </div>
+        <div style="background:var(--black);padding:2.5rem" class="fade-in-up">
+          <div style="width:32px;height:1px;background:var(--accent-gold);margin-bottom:1.5rem"></div>
+          <h3 style="font-size:1.1rem;color:var(--white);margin-bottom:0.75rem">Premium Products Only</h3>
+          <p style="font-size:0.85rem;color:var(--light-grey)">We use Koch Chemie and Ceramic Pro exclusively — because we won't compromise on the chemistry that protects your investment.</p>
+        </div>
+        <div style="background:var(--black);padding:2.5rem" class="fade-in-up">
+          <div style="width:32px;height:1px;background:var(--accent-gold);margin-bottom:1.5rem"></div>
+          <h3 style="font-size:1.1rem;color:var(--white);margin-bottom:0.75rem">White Glove Service</h3>
+          <p style="font-size:0.85rem;color:var(--light-grey)">Collection and delivery available. Dedicated project management. Full photographic documentation before and after every job.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta-inner fade-in-up">
+        <h2 class="display-lg">Let's talk<br>about your project.</h2>
+        <p>Every great project begins with a conversation. Reach out and let us understand what you need.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary" onclick="showPage('contact')">
+            Get in Touch
+            <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05)">
+        <span style="font-family:var(--font-display);font-size:1.2rem;letter-spacing:0.1em">VELAR<span style="color:var(--accent-gold)">.</span></span>
+        <span>© 2025 VELAR Studio Ltd.</span>
+        <a href="#" onclick="showPage('contact')" style="color:var(--accent-gold);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase">Book a Consultation →</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-about -->
+
+
+<!-- ======================== GALLERY PAGE ======================== -->
+<div class="page" id="page-gallery">
+
+  <section class="gallery-header">
+    <div class="container">
+      <span class="label" style="display:block;margin-bottom:1.5rem">Portfolio</span>
+      <h1 class="display-lg fade-in-up">Work that speaks<br><span style="font-style:italic;color:var(--accent-gold)">for itself.</span></h1>
+      <p style="max-width:480px;margin-top:1.5rem;color:var(--light-grey)">Every image represents a project where precision was non-negotiable. Browse our work across vehicles, marine, and residential categories.</p>
+      <div class="gallery-filter" style="margin-top:2.5rem">
+        <button class="filter-btn active">All Work</button>
+        <button class="filter-btn">Automotive</button>
+        <button class="filter-btn">PPF</button>
+        <button class="filter-btn">Ceramic</button>
+        <button class="filter-btn">Restoration</button>
+        <button class="filter-btn">Marine</button>
+        <button class="filter-btn">Residential</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:var(--spacing-xl)">
+    <div class="container" style="padding-left:0;padding-right:0;max-width:100%">
+      <div class="gallery-masonry">
+
+        <div class="gallery-item wide">
+          <div class="gallery-item-inner">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/><path d="M4 22h40M14 10v28" stroke="#b8986a" stroke-width="0.8"/></svg>
+              <p class="gallery-placeholder-text">Ferrari 488 — Full PPF + Ceramic</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Ferrari 488 Pista</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Full PPF + Ceramic Pro Gold</p>
+          </div>
+        </div>
+
+        <div class="gallery-item tall">
+          <div class="gallery-item-inner" style="background:linear-gradient(160deg,#1a1a1a,#0d0d0d)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Porsche GT3 — Respray</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Porsche 911 GT3 RS</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Full Respray + Ceramic</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background:linear-gradient(135deg,#141414,#1e1a18)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">BMW M4 — Wrap</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">BMW M4 Competition</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Satin Wrap + PPF</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background:linear-gradient(135deg,#111,#1a1a14)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Bentley — Detail</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Bentley Continental GT</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Full Detail + Ceramic</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background:linear-gradient(180deg,#12121a,#0e0e0e)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Marine — Ceramic</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">42ft Motor Vessel</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Ceramic Pro Marine</p>
+          </div>
+        </div>
+
+        <div class="gallery-item wide">
+          <div class="gallery-item-inner" style="background:linear-gradient(160deg,#1a1814,#111)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">McLaren 720S — Full Restoration</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">McLaren 720S</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Paint Correction + Full PPF</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background:linear-gradient(135deg,#141414,#0e1010)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Residential — Glass Coat</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Residential Glass</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Ceramic Glass Coating</p>
+          </div>
+        </div>
+
+        <div class="gallery-item tall">
+          <div class="gallery-item-inner" style="background:linear-gradient(135deg,#1a1a1a,#100e0e)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Lamborghini — Before/After</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Lamborghini Huracán</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">3-Stage Paint Correction</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background:linear-gradient(135deg,#14140e,#111)">
+            <div style="text-align:center">
+              <svg class="gallery-placeholder-icon" viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="2" stroke="#b8986a" stroke-width="1"/></svg>
+              <p class="gallery-placeholder-text">Range Rover — Detail</p>
+            </div>
+          </div>
+          <div class="gallery-item-overlay"></div>
+          <div class="gallery-item-label">
+            <span class="label">Range Rover SV</span>
+            <p style="font-size:0.8rem;color:var(--off-white);margin-top:0.2rem">Full Exterior Detail</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-cta" style="padding-top:var(--spacing-lg)">
+    <div class="container">
+      <div class="cta-inner fade-in-up">
+        <h2 class="display-md">Your project<br>could be next.</h2>
+        <p style="max-width:440px;margin:1rem auto 2.5rem">Whether it's a concours-grade restoration or a simple ceramic coating, we approach every project as if it were our own.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary" onclick="showPage('contact')">
+            Enquire Now
+            <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05)">
+        <span style="font-family:var(--font-display);font-size:1.2rem;letter-spacing:0.1em">VELAR<span style="color:var(--accent-gold)">.</span></span>
+        <span>© 2025 VELAR Studio Ltd.</span>
+        <a href="#" onclick="showPage('contact')" style="color:var(--accent-gold);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase">Book a Consultation →</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-gallery -->
+
+
+<!-- ======================== PRODUCTS PAGE ======================== -->
+<div class="page" id="page-products">
+
+  <section class="products-header">
+    <div class="container">
+      <span class="label" style="display:block;margin-bottom:1.5rem">NZ Official Distributor</span>
+      <h1 class="display-lg fade-in-up">Koch Chemie<br><span style="font-style:italic;color:var(--accent-gold)">New Zealand.</span></h1>
+    </div>
+  </section>
+
+  <section style="padding-bottom:var(--spacing-xl)">
+    <div class="container">
+      <div class="products-intro-grid">
+        <div class="fade-in-up">
+          <p class="body-lg" style="margin-bottom:1.5rem">VELAR is New Zealand's official importer and distributor of Koch Chemie — Germany's premium professional detailing chemistry, trusted by the world's finest automotive workshops.</p>
+          <p style="margin-bottom:1.2rem">Founded in Germany in 1968, Koch Chemie has become the gold standard for professional detailing chemistry. Their products are formulated for professional use and used exclusively in our studio for every detail we perform.</p>
+          <p>We supply trade and retail customers across New Zealand. Contact us for wholesale pricing, trade accounts, and bulk orders.</p>
+          <div style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="#" class="btn-primary" onclick="showPage('contact')">
+              Trade Enquiry
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+            <a href="#" class="btn-outline" onclick="showPage('contact')">Retail Order</a>
+          </div>
+        </div>
+        <div class="fade-in-up" style="background:var(--near-black);padding:3rem;position:relative;overflow:hidden">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 70% 50%,rgba(184,152,106,0.06),transparent)"></div>
+          <span class="label" style="display:block;margin-bottom:1rem">Why Koch Chemie</span>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:1rem;position:relative">
+            <li style="display:flex;gap:1rem;align-items:flex-start">
+              <div style="width:16px;height:1px;background:var(--accent-gold);margin-top:0.6rem;flex-shrink:0"></div>
+              <div>
+                <strong style="color:var(--white);font-size:0.9rem;font-weight:400">German Engineering</strong>
+                <p style="font-size:0.82rem;color:var(--light-grey);margin-top:0.2rem">Formulated in Germany to precise professional standards since 1968</p>
+              </div>
+            </li>
+            <li style="display:flex;gap:1rem;align-items:flex-start">
+              <div style="width:16px;height:1px;background:var(--accent-gold);margin-top:0.6rem;flex-shrink:0"></div>
+              <div>
+                <strong style="color:var(--white);font-size:0.9rem;font-weight:400">No Compromise Chemistry</strong>
+                <p style="font-size:0.82rem;color:var(--light-grey);margin-top:0.2rem">pH-neutral, paint-safe formulations used by professionals worldwide</p>
+              </div>
+            </li>
+            <li style="display:flex;gap:1rem;align-items:flex-start">
+              <div style="width:16px;height:1px;background:var(--accent-gold);margin-top:0.6rem;flex-shrink:0"></div>
+              <div>
+                <strong style="color:var(--white);font-size:0.9rem;font-weight:400">Professional Grade</strong>
+                <p style="font-size:0.82rem;color:var(--light-grey);margin-top:0.2rem">The same products our technicians use on Ferraris and Porsches every day</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Product Categories -->
+      <div style="margin-bottom:3rem">
+        <span class="label" style="display:block;margin-bottom:1rem">Product Range</span>
+        <div style="width:40px;height:1px;background:var(--accent-gold)"></div>
+      </div>
+
+      <div class="products-grid">
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Wash</span>
+          <h3>Nano Magic Shampoo</h3>
+          <p>pH-neutral shampoo with SiO2 nanotechnology for enhanced water beading. Safe on all coatings, waxes, and PPF.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Automotive</span>
+            <span class="product-use-tag">Marine</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Decontamination</span>
+          <h3>F6.01 Ferro Neutraliser</h3>
+          <p>Iron and fallout remover. Colour-change formula activates on contact with iron contamination, making safe removal simple.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Automotive</span>
+            <span class="product-use-tag">Wheels</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Correction</span>
+          <h3>H9.01 Heavy Cut</h3>
+          <p>Professional compound for severe paint defects, heavy swirl marks, and deep scratches. Fast cutting with minimal dusting.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Paint Correction</span>
+            <span class="product-use-tag">Pro</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Correction</span>
+          <h3>P6.01 Fine Cut</h3>
+          <p>Finishing compound for light defects and final polishing stage. Produces a flawless, high-gloss finish without hazing.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Finishing</span>
+            <span class="product-use-tag">Pro</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Protection</span>
+          <h3>Coating Booster</h3>
+          <p>SiO2 spray sealant and ceramic coating refresher. Extends and enhances existing coating performance in minutes.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Automotive</span>
+            <span class="product-use-tag">Marine</span>
+            <span class="product-use-tag">Maintenance</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Interior</span>
+          <h3>Cockpit Premium</h3>
+          <p>Interior cleaner and conditioner for all surface types — leather, plastics, rubber, and vinyl. UV protection included.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Interior</span>
+            <span class="product-use-tag">Marine</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Tyres</span>
+          <h3>T1.01 Tyre Cleaner</h3>
+          <p>Powerful tyre and rubber cleaner that removes brake dust, silicone residue, and embedded grime safely and efficiently.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Wheels</span>
+            <span class="product-use-tag">Tyres</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Drying</span>
+          <h3>Drying Towel Pro</h3>
+          <p>Ultra-plush 1200gsm microfibre drying towel. Soft pile prevents surface marring on even the finest paint finishes.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">All Surfaces</span>
+          </div>
+        </div>
+
+        <div class="product-card fade-in-up">
+          <span class="product-badge">Wheels</span>
+          <h3>F8.02 Wheel Cleaner</h3>
+          <p>Acid-free, colour-reactive wheel cleaner. Safe on all alloy, chrome, and painted finishes including carbon fibre wheels.</p>
+          <div class="product-uses">
+            <span class="product-use-tag">Automotive</span>
+            <span class="product-use-tag">Marine</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section style="background:var(--near-black);padding:var(--spacing-xl) 0">
+    <div class="container">
+      <div style="text-align:center;max-width:600px;margin:0 auto">
+        <span class="label" style="display:block;margin-bottom:1.5rem">Trade & Retail Supply</span>
+        <h2 class="display-md fade-in-up">Interested in<br>stocking Koch Chemie?</h2>
+        <p style="margin:1.5rem 0 3rem">We supply professional detailers, workshops, and retailers across New Zealand. Contact us to discuss trade pricing, account setup, and minimum order requirements.</p>
+        <a href="#" class="btn-primary" onclick="showPage('contact')">
+          Enquire Now
+          <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:2rem;border-top:1px solid rgba(255,255,255,0.05)">
+        <span style="font-family:var(--font-display);font-size:1.2rem;letter-spacing:0.1em">VELAR<span style="color:var(--accent-gold)">.</span></span>
+        <span>© 2025 VELAR Studio Ltd.</span>
+        <a href="#" onclick="showPage('contact')" style="color:var(--accent-gold);text-decoration:none;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase">Book a Consultation →</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-products -->
+
+
+<!-- ======================== CONTACT PAGE ======================== -->
+<div class="page" id="page-contact">
+
+  <section class="contact-header">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info fade-in-up">
+          <span class="label">Get in Touch</span>
+          <h1 class="display-lg">Begin your<br><span style="font-style:italic;color:var(--accent-gold)">project.</span></h1>
+          <p class="body-md" style="margin:2rem 0 3rem;max-width:380px">Tell us what you have. We'll listen, assess, and recommend the approach that makes the most sense for your investment.</p>
+
+          <div class="contact-detail">
+            <h4>Studio Location</h4>
+            <p>Auckland, New Zealand<br><span style="font-size:0.85rem;color:var(--light-grey)">Exact address provided on confirmation</span></p>
+          </div>
+
+          <div class="contact-detail">
+            <h4>Phone</h4>
+            <a href="tel:+6493001234">+64 9 300 1234</a>
+          </div>
+
+          <div class="contact-detail">
+            <h4>Email</h4>
+            <a href="mailto:studio@velar.co.nz">studio@velar.co.nz</a>
+          </div>
+
+          <div class="contact-detail">
+            <h4>Studio Hours</h4>
+            <p>Monday – Friday: 8:00am – 6:00pm<br>Saturday: 9:00am – 3:00pm<br>Sunday: Closed</p>
+          </div>
+
+          <div style="margin-top:3rem;padding-top:2.5rem;border-top:1px solid rgba(255,255,255,0.05)">
+            <span class="label" style="display:block;margin-bottom:1.2rem">Collection & Delivery</span>
+            <p style="font-size:0.85rem;color:var(--light-grey)">We offer vehicle collection and delivery throughout Greater Auckland for qualifying projects.</p>
+          </div>
+        </div>
+
+        <div class="fade-in-up">
+          <form class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="James" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Wilson" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="james@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+64 21 000 0000" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service of Interest</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option>Paint Protection Film (PPF)</option>
+                <option>Ceramic Coating</option>
+                <option>Vehicle Wrap</option>
+                <option>Full Restoration</option>
+                <option>Paint Shop / Respray</option>
+                <option>Luxury Detailing</option>
+                <option>Marine Detailing & Coating</option>
+                <option>Residential Surface Protection</option>
+                <option>Koch Chemie Products</option>
+                <option>Other / Multiple Services</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="vehicle">Vehicle / Asset Details</label>
+              <input type="text" id="vehicle" name="vehicle" placeholder="e.g. 2023 Ferrari 296 GTB, Grigio Silverstone" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell Us More</label>
+              <textarea id="message" name="message" placeholder="Describe your project, current condition, timeline, or any questions you have. The more detail you provide, the better we can prepare for your consultation."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Approximate Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Prefer not to say</option>
+                <option>Under $1,000</option>
+                <option>$1,000 – $3,000</option>
+                <option>$3,000 – $8,000</option>
+                <option>$8,000 – $20,000</option>
+                <option>$20,000+</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit">
+              Send Enquiry
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+
+          </form>
+
+          <div id="form-success" style="display:none;padding:2rem;background:rgba(184,152,106,0.06);border:1px solid rgba(184,152,106,0.2);margin-top:1.5rem;border-radius:var(--radius-sm)">
+            <span class="label" style="display:block;margin-bottom:0.75rem">Message Received</span>
+            <p style="font-size:0.9rem;color:var(--off-white)">Thank you for your enquiry. A member of our team will be in touch within 24 hours.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>VELAR<span>.</span></h3>
+          <p>Auckland's premier restoration and protection studio. Servicing luxury vehicles, marine craft, and residential properties across New Zealand.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('services')">PPF & Ceramic</a></li>
+            <li><a href="#" onclick="showPage('services')">Full Restoration</a></li>
+            <li><a href="#" onclick="showPage('services')">Marine</a></li>
+            <li><a href="#" onclick="showPage('services')">Residential</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('about')">About</a></li>
+            <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+            <li><a href="#" onclick="showPage('products')">Koch Chemie</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+6493001234">+64 9 300 1234</a></li>
+            <li><a href="mailto:studio@velar.co.nz">studio@velar.co.nz</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 VELAR Studio Ltd. All rights reserved.</span>
+        <span>Auckland, New Zealand</span>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-contact -->
+
+
+<!-- ======================== JAVASCRIPT ======================== -->
+<script src = "script/script.js"></script>
+
+</body>
+</html>
